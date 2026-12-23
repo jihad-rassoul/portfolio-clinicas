@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lume Estética e Dermatologia — modelo de demonstração</title><meta name="description" content="Landing page de demonstração para clínica fictícia, criada como portfólio.">
+<link rel="stylesheet" href="style.css"></head><body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header><nav class="nav" aria-label="Principal"><a class="logo" href="#inicio">Lume <span>Estética e Dermatologia</span></a>
+<button class="burger" aria-expanded="false" aria-label="Abrir menu">☰</button>
+<ul class="menu"><li><a href="#servicos">Serviços</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#agendar">Agendar</a></li><li><a href="#faq">Dúvidas</a></li></ul></nav></header>
+<main id="conteudo">
+<section class="hero" id="inicio"><div class="wrap"><span class="badge">Estética · modelo demonstrativo</span><h1>Beleza com segurança e <em>naturalidade</em></h1><p>Dermatologia estética, laser e cuidados com a pele com avaliação individual. (Clínica fictícia de demonstração.)</p>
+<p><a class="btn" href="#agendar">Solicitar agendamento</a> <a class="btn alt" href="https://wa.me/5511991836260" target="_blank" rel="noopener">Falar no WhatsApp</a></p>
+<p class="demo">Clínica fictícia — página de demonstração de portfólio. Nenhum dado real de paciente, profissional ou avaliação.</p><figure class="hero-visual" aria-hidden="true"><svg viewBox="0 0 520 240" fill="none"><circle class="pulso" cx="260" cy="112" r="88" fill="rgba(255,255,255,.13)"/><path class="flutua" d="M260 42c38 44 58 74 58 104a58 58 0 1 1-116 0c0-30 20-60 58-104Z" fill="#fff"/><path class="linha" d="M40 202c80-24 150 12 220-6s150-28 220-4" stroke="rgba(255,255,255,.75)" stroke-width="3" stroke-linecap="round"/><circle cx="118" cy="60" r="9" fill="rgba(255,255,255,.8)"/><circle cx="412" cy="76" r="13" fill="rgba(255,255,255,.55)"/></svg><figcaption>Avaliação individual antes de qualquer procedimento.</figcaption></figure></div></section>
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Limpeza de pele</span><span>Peeling</span><span>Laser</span><span>Skincare guiado</span><span>Drenagem</span><span>Avaliação individual</span><span>Limpeza de pele</span><span>Peeling</span><span>Laser</span><span>Skincare guiado</span><span>Drenagem</span><span>Avaliação individual</span></div></div>
+<section id="servicos"><div class="wrap"><h2>Serviços</h2>
+<label for="busca">Buscar serviço</label><input class="search" id="busca" data-busca type="search" placeholder="Digite para filtrar em tempo real…">
+<div class="chips" role="group" aria-label="Filtrar por categoria"><button class="chip" data-filtro="todos" aria-pressed="true">Todos</button><button class="chip" data-filtro="corporal" aria-pressed="false">Corporal</button><button class="chip" data-filtro="facial" aria-pressed="false">Facial</button><button class="chip" data-filtro="injetaveis" aria-pressed="false">Injetaveis</button><button class="chip" data-filtro="laser" aria-pressed="false">Laser</button></div>
+<div class="grid"><article class="card reveal" data-card data-categoria="facial"><div class="icon" aria-hidden="true"><span></span></div><h3>Limpeza de pele</h3><p>Renovação e viço para a pele.</p></article><article class="card reveal" data-card data-categoria="facial"><div class="icon" aria-hidden="true"><span></span></div><h3>Peeling</h3><p>Textura e manchas sob avaliação.</p></article><article class="card reveal" data-card data-categoria="laser"><div class="icon" aria-hidden="true"><span></span></div><h3>Laser</h3><p>Depilação e rejuvenescimento (exemplo).</p></article><article class="card reveal" data-card data-categoria="injetaveis"><div class="icon" aria-hidden="true"><span></span></div><h3>Toxina botulínica</h3><p>Aplicação médica com naturalidade.</p></article><article class="card reveal" data-card data-categoria="facial"><div class="icon" aria-hidden="true"><span></span></div><h3>Skincare guiado</h3><p>Rotina personalizada para casa.</p></article><article class="card reveal" data-card data-categoria="corporal"><div class="icon" aria-hidden="true"><span></span></div><h3>Drenagem</h3><p>Bem-estar e leveza corporal.</p></article></div></div></section>
+<section id="sobre"><div class="wrap"><h2>Sobre e diferenciais</h2><div class="grid">
+<article class="card reveal"><h3>Atendimento humanizado</h3><p>Texto de exemplo: escuta, clareza no plano de tratamento e retorno pelo WhatsApp.</p></article>
+<article class="card reveal"><h3>Estrutura moderna</h3><p>Texto de exemplo: equipamentos atuais, biossegurança e ambiente confortável.</p></article>
+<article class="card reveal"><h3>Facilidade</h3><p>Texto de exemplo: convênios, parcelamento e horários estendidos — ajuste conforme a clínica real.</p></article>
+</div></div></section>
+<section id="agendar"><div class="wrap"><h2>Solicite seu agendamento</h2>
+<form id="agendamento" data-profissionais="{&quot;Dermatologia&quot;: [&quot;Dra. Exemplo J (fictícia)&quot;], &quot;Estética facial&quot;: [&quot;Profissional Exemplo K (fictícia)&quot;, &quot;Profissional Exemplo L (fictícia)&quot;]}" novalidate>
+<label for="especialidade">Especialidade</label><select id="especialidade"><option>Dermatologia</option><option>Estética facial</option></select>
+<label for="profissional">Profissional (fictício)</label><select id="profissional"></select>
+<label>Escolha o dia</label><div class="days" id="dias"></div>
+<label>Horários disponíveis (exemplo)</label><div class="times" id="horarios"></div>
+<label for="nome">Nome completo</label><input id="nome" autocomplete="name" placeholder="Seu nome e sobrenome">
+<label for="whats">WhatsApp com DDD</label><input id="whats" inputmode="tel" autocomplete="tel" placeholder="(11) 99999-9999">
+<label for="convenio">Convênio</label><select id="convenio"><option>Particular</option><option>Convênio (a confirmar)</option><option>Não sei / quero informações</option></select>
+<p class="erro" id="erro" role="alert"></p>
+<button class="btn" type="submit">Ver resumo e enviar pelo WhatsApp</button>
+<div class="resumo" id="resumo" aria-live="polite"></div>
+</form></div></section>
+<section id="faq"><div class="wrap"><h2>Perguntas frequentes</h2><details><summary>Os procedimentos têm avaliação antes?</summary><p>Texto de exemplo: sim, avaliação individual antes de qualquer procedimento.</p></details><details><summary>Quantas sessões preciso?</summary><p>Texto de exemplo: depende da avaliação; nada de promessa de resultado.</p></details><details><summary>Posso parcelar?</summary><p>Texto de exemplo: condições definidas pela clínica real.</p></details></div></section>
+</main>
+<footer><div class="wrap"><p><strong>Lume Estética e Dermatologia</strong> — clínica fictícia, página de demonstração criada por Jihad Rassoul como portfólio.</p>
+<p>Quer uma página assim para sua clínica? <a href="https://wa.me/5511991836260" target="_blank" rel="noopener">WhatsApp (11) 99183-6260</a> · jihadrassoul639@gmail.com</p></div></footer>
+<script src="app.js"></script></body></html>
