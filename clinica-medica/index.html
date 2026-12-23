@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vida Plena Clínica Médica — modelo de demonstração</title>
+<meta name="description" content="Landing page flagship de demonstração para clínica médica fictícia, criada como portfólio por Jihad Rassoul.">
+<link rel="preload" as="image" href="img/hero.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <nav class="nav" aria-label="Principal">
+    <a class="logo" href="#inicio">Vida Plena<span>clínica médica</span></a>
+    <button class="burger" aria-expanded="false" aria-label="Abrir menu">☰</button>
+    <ul class="menu">
+      <li><a href="#especialidades">Especialidades</a></li>
+      <li><a href="#como-funciona">Como funciona</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#faq">Dúvidas</a></li>
+      <li><a class="menu-cta" href="#agendar">Agendar</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-media" aria-hidden="true">
+    <img src="img/hero.webp" alt="" fetchpriority="high" data-parallax="0.12">
+    <div class="hero-veu"></div>
+  </div>
+  <div class="hero-texto">
+    <p class="hero-eyebrow reveal">Clínica médica e exames</p>
+    <h1 class="reveal">Sua saúde,<br>sem espera.<br><em>Sem burocracia.</em></h1>
+    <p class="hero-sub reveal">Consulta, exame e resultado no mesmo lugar. Você escolhe o dia e o horário aqui, em menos de um minuto.</p>
+    <div class="hero-acoes reveal">
+      <a class="btn btn-claro" href="#agendar">Solicitar agendamento</a>
+      <a class="btn btn-vidro" href="https://wa.me/5511991836260" target="_blank" rel="noopener">WhatsApp (11) 99183-6260</a>
+    </div>
+    <p class="hero-demo reveal">Clínica fictícia — página de demonstração de portfólio.</p>
+  </div>
+  <a class="scroll-hint" href="#especialidades" aria-label="Rolar para ver mais"><span></span></a>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+  <span>Clínica geral</span><span>Cardiologia</span><span>Pediatria</span><span>Laboratório</span><span>Imagem</span><span>Vacinas</span>
+  <span>Clínica geral</span><span>Cardiologia</span><span>Pediatria</span><span>Laboratório</span><span>Imagem</span><span>Vacinas</span>
+</div></div>
+
+<!-- MANIFESTO -->
+<section class="manifesto">
+  <div class="wrap">
+    <p class="eyebrow reveal">Por que a Vida Plena</p>
+    <h2 class="reveal">Cuidar da saúde não deveria<br>ser a parte difícil do seu dia.</h2>
+    <p class="manifesto-sub reveal">Nada de fila no telefone, nada de ir e voltar três vezes. Você agenda pelo celular, faz a consulta e o exame na mesma visita e recebe o resultado online.</p>
+  </div>
+</section>
+
+<!-- ESPECIALIDADES COM FOTO -->
+<section class="especialidades" id="especialidades">
+  <div class="wrap">
+    <div class="secao-cabeca">
+      <p class="eyebrow reveal">Especialidades</p>
+      <h2 class="reveal">Quem cuida de você</h2>
+    </div>
+    <div class="esp-grid">
+      <article class="esp-card reveal">
+        <div class="esp-foto"><img src="img/consulta.webp" alt="Médico conversando com paciente em consultório claro e moderno" loading="lazy"></div>
+        <div class="esp-texto"><h3>Clínica geral</h3><p>A porta de entrada. Avaliação completa, plano de tratamento claro e acompanhamento de verdade.</p><a href="#agendar">Agendar consulta →</a></div>
+      </article>
+      <article class="esp-card reveal">
+        <div class="esp-foto"><img src="img/cardio.webp" alt="Cardiologista examinando paciente com estetoscópio" loading="lazy"></div>
+        <div class="esp-texto"><h3>Cardiologia</h3><p>Prevenção e diagnóstico do coração, com exame de imagem no mesmo prédio.</p><a href="#agendar">Agendar consulta →</a></div>
+      </article>
+      <article class="esp-card reveal">
+        <div class="esp-foto"><img src="img/pediatria.webp" alt="Pediatra atendendo criança pequena em consultório" loading="lazy"></div>
+        <div class="esp-texto"><h3>Pediatria</h3><p>Do bebê ao adolescente, com tempo para ouvir os pais e explicar sem pressa.</p><a href="#agendar">Agendar consulta →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- STORYTELLING STICKY -->
+<section class="historia" id="como-funciona">
+  <div class="historia-foto" aria-hidden="true">
+    <img src="img/consulta.webp" alt="" class="ativa" data-foto="0" loading="lazy">
+    <img src="img/lab.jpg" alt="" data-foto="1" loading="lazy">
+    <img src="img/tecnologia.webp" alt="" data-foto="2" loading="lazy">
+  </div>
+  <div class="historia-passos">
+    <article class="passo" data-passo="0">
+      <p class="passo-num">01</p>
+      <h2>Você agenda<br>em um minuto.</h2>
+      <p>Escolhe a especialidade, o dia e o horário nesta página. A solicitação chega pronta no WhatsApp da clínica. Sem ligação, sem espera.</p>
+    </article>
+    <article class="passo" data-passo="1">
+      <p class="passo-num">02</p>
+      <h2>Consulta e exame<br>na mesma visita.</h2>
+      <p>Laboratório e imagem dentro da clínica. O médico pede, você coleta, e ninguém te manda atravessar a cidade.</p>
+    </article>
+    <article class="passo" data-passo="2">
+      <p class="passo-num">03</p>
+      <h2>Resultado online,<br>retorno pelo WhatsApp.</h2>
+      <p>Você recebe o resultado no celular e o retorno já vem agendado. Sua saúde acompanhada, não arquivada.</p>
+    </article>
+  </div>
+</section>
+
+<!-- NÚMEROS -->
+<section class="numeros">
+  <div class="wrap numeros-grid">
+    <div class="numero reveal"><strong><span data-count="6">0</span></strong><p>serviços neste modelo</p></div>
+    <div class="numero reveal"><strong><span data-count="7">0</span></strong><p>dias de agenda abertos</p></div>
+    <div class="numero reveal"><strong><span data-count="3">0</span></strong><p>passos para solicitar</p></div>
+    <div class="numero reveal"><strong><span data-count="1">0</span></strong><p>minuto para agendar</p></div>
+  </div>
+  <p class="numeros-nota">Números do modelo de demonstração — ajuste com os dados reais da clínica.</p>
+</section>
+
+<!-- FULL-BLEED LABORATÓRIO -->
+<section class="fullbleed">
+  <img src="img/lab.jpg" alt="Tubos de coleta de exames organizados em laboratório" loading="lazy" data-parallax="0.1">
+  <div class="fullbleed-veu"></div>
+  <div class="fullbleed-texto wrap">
+    <p class="eyebrow claro reveal">Laboratório próprio</p>
+    <h2 class="reveal">O exame que o médico pediu,<br>feito antes de você ir embora.</h2>
+    <a class="btn btn-claro reveal" href="#agendar">Ver horários</a>
+  </div>
+</section>
+
+<!-- SERVIÇOS / BUSCA -->
+<section class="servicos" id="servicos">
+  <div class="wrap">
+    <div class="secao-cabeca">
+      <p class="eyebrow reveal">Todos os serviços</p>
+      <h2 class="reveal">O que você procura?</h2>
+    </div>
+    <label class="busca-rotulo" for="busca">Buscar serviço</label>
+    <input class="search" id="busca" data-busca type="search" placeholder="Digite para filtrar em tempo real…">
+    <div class="chips" role="group" aria-label="Filtrar por categoria">
+      <button class="chip" data-filtro="todos" aria-pressed="true">Todos</button>
+      <button class="chip" data-filtro="consultas" aria-pressed="false">Consultas</button>
+      <button class="chip" data-filtro="exames" aria-pressed="false">Exames</button>
+      <button class="chip" data-filtro="prevencao" aria-pressed="false">Prevenção</button>
+    </div>
+    <div class="grid">
+      <article class="card reveal" data-card data-categoria="consultas"><h3>Clínica geral</h3><p>Consulta completa e acompanhamento.</p></article>
+      <article class="card reveal" data-card data-categoria="consultas"><h3>Cardiologia</h3><p>Avaliação do coração e prevenção.</p></article>
+      <article class="card reveal" data-card data-categoria="consultas"><h3>Pediatria</h3><p>Cuidado com bebês, crianças e adolescentes.</p></article>
+      <article class="card reveal" data-card data-categoria="exames"><h3>Laboratório</h3><p>Exames de sangue com coleta no local.</p></article>
+      <article class="card reveal" data-card data-categoria="exames"><h3>Imagem</h3><p>Ultrassom e raio-X (exemplo).</p></article>
+      <article class="card reveal" data-card data-categoria="prevencao"><h3>Vacinas</h3><p>Calendário vacinal atualizado (exemplo).</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- AGENDAMENTO -->
+<section class="agendar" id="agendar">
+  <div class="agendar-foto" aria-hidden="true"><img src="img/tecnologia.webp" alt="" loading="lazy" data-parallax="0.08"></div>
+  <div class="agendar-corpo">
+    <p class="eyebrow reveal">Agendamento</p>
+    <h2 class="reveal">Escolha seu horário.</h2>
+    <p class="agendar-sub reveal">Demonstração funcional: a solicitação é montada e aberta no WhatsApp. Nada é enviado sem o seu clique.</p>
+    <form id="agendamento" data-profissionais="{&quot;Clínica geral&quot;: [&quot;Dr. Exemplo F (fictício)&quot;, &quot;Dra. Exemplo G (fictícia)&quot;], &quot;Cardiologia&quot;: [&quot;Dra. Exemplo H (fictícia)&quot;], &quot;Pediatria&quot;: [&quot;Dr. Exemplo I (fictício)&quot;]}" novalidate>
+      <div class="campo-duplo">
+        <div><label for="especialidade">Especialidade</label>
+        <select id="especialidade"><option>Clínica geral</option><option>Cardiologia</option><option>Pediatria</option></select></div>
+        <div><label for="profissional">Profissional (fictício)</label>
+        <select id="profissional"></select></div>
+      </div>
+      <label>Escolha o dia</label>
+      <div class="days" id="dias"></div>
+      <label>Horários disponíveis (exemplo)</label>
+      <div class="times" id="horarios"></div>
+      <div class="campo-duplo">
+        <div><label for="nome">Nome completo</label>
+        <input id="nome" autocomplete="name" placeholder="Seu nome e sobrenome"></div>
+        <div><label for="whats">WhatsApp com DDD</label>
+        <input id="whats" inputmode="tel" autocomplete="tel" placeholder="(11) 99999-9999"></div>
+      </div>
+      <label for="convenio">Convênio</label>
+      <select id="convenio"><option>Particular</option><option>Convênio (a confirmar)</option><option>Não sei / quero informações</option></select>
+      <p class="erro" id="erro" role="alert"></p>
+      <button class="btn btn-primario btn-bloco" type="submit">Ver resumo e enviar pelo WhatsApp</button>
+      <div class="resumo" id="resumo" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap faq-wrap">
+    <p class="eyebrow reveal">Dúvidas</p>
+    <h2 class="reveal">Perguntas frequentes</h2>
+    <details class="reveal"><summary>Preciso de pedido para exame?</summary><p>Texto de exemplo: alguns exames exigem pedido médico; confirme na página real da clínica.</p></details>
+    <details class="reveal"><summary>Como recebo o resultado?</summary><p>Texto de exemplo: resultado online, com acesso pelo celular.</p></details>
+    <details class="reveal"><summary>Atendem urgência?</summary><p>Texto de exemplo: defina o fluxo real de urgências antes de publicar.</p></details>
+    <details class="reveal"><summary>Quais convênios aceitam?</summary><p>Texto de exemplo: liste aqui os convênios reais ou o valor da consulta particular.</p></details>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final">
+  <img src="img/hero.webp" alt="" loading="lazy" data-parallax="0.1">
+  <div class="fullbleed-veu"></div>
+  <div class="cta-texto wrap">
+    <h2 class="reveal">Sua próxima consulta<br>começa aqui.</h2>
+    <div class="hero-acoes reveal">
+      <a class="btn btn-claro" href="#agendar">Solicitar agendamento</a>
+      <a class="btn btn-vidro" href="https://wa.me/5511991836260" target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Vida Plena Clínica Médica</strong> — clínica fictícia. Página de demonstração criada por Jihad Rassoul como portfólio; nenhum dado real de paciente, profissional ou avaliação.</p>
+    <p>Quer uma página assim para sua clínica? <a href="https://wa.me/5511991836260" target="_blank" rel="noopener">WhatsApp (11) 99183-6260</a> · jihadrassoul639@gmail.com</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
